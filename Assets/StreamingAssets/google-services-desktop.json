@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589208680305",
+    "project_id": "honeydrop-fe2d6",
+    "storage_bucket": "honeydrop-fe2d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589208680305:android:b1b2fd9c3f3fbdbfaa28d0",
+        "android_client_info": {
+          "package_name": "com.synnoviq.honeydrop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDOSxgOdk_sjE49I-PfY-LJyQY-oop7Ww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

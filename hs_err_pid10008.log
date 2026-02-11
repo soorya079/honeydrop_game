@@ -1,0 +1,199 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 65536 bytes for Failed to commit area from 0x000001fc27f60000 to 0x000001fc27f70000 of length 65536.
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (./src/hotspot/os/windows/os_windows.cpp:3387), pid=10008, tid=14428
+#
+# JRE version:  (11.0.14.1+1) (build )
+# Java VM: OpenJDK 64-Bit Server VM (11.0.14.1+1, mixed mode, sharing, tiered, compressed oops, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dcom.android.sdkmanager.toolsdir=C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\6.0\bin\\.. com.android.sdklib.tool.AvdManagerCli list target -c
+
+Host: Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz, 8 cores, 7G,  Windows 10 , 64 bit Build 19041 (10.0.19041.1466)
+Time: Sat Jun 21 10:53:40 2025 India Standard Time elapsed time: 0.014868 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001fc0b5fe000):  JavaThread "Unknown thread" [_thread_in_vm, id=14428, stack(0x000000acd5a00000,0x000000acd5b00000)]
+
+Stack: [0x000000acd5a00000,0x000000acd5b00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x61e59a]
+V  [jvm.dll+0x7aaca9]
+V  [jvm.dll+0x7ac398]
+V  [jvm.dll+0x7aca73]
+V  [jvm.dll+0x24f9b8]
+V  [jvm.dll+0x61b83a]
+V  [jvm.dll+0x6100c5]
+V  [jvm.dll+0x30772c]
+V  [jvm.dll+0x3075b2]
+V  [jvm.dll+0x30c3f0]
+V  [jvm.dll+0x352755]
+V  [jvm.dll+0x352160]
+V  [jvm.dll+0x2e4728]
+V  [jvm.dll+0x2e5886]
+V  [jvm.dll+0x784b07]
+V  [jvm.dll+0x78628f]
+V  [jvm.dll+0x35f479]
+V  [jvm.dll+0x767aa0]
+V  [jvm.dll+0x3ccf1f]
+V  [jvm.dll+0x3cf2b1]
+C  [jli.dll+0x5207]
+C  [ucrtbase.dll+0x21bb2]
+C  [KERNEL32.DLL+0x17034]
+C  [ntdll.dll+0x52651]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x000001fc0b50fbd0, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x000001fc0d826800 GCTaskThread "GC Thread#0" [stack: 0x000000acd5b00000,0x000000acd5c00000] [id=9488]
+  0x000001fc0d859800 ConcurrentGCThread "G1 Main Marker" [stack: 0x000000acd5c00000,0x000000acd5d00000] [id=13508]
+  0x000001fc0d85a800 ConcurrentGCThread "G1 Conc#0" [stack: 0x000000acd5d00000,0x000000acd5e00000] [id=15636]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ff83fb03ef7]
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x000001fc0b5fa1a0] Heap_lock - owner thread: 0x000001fc0b5fe000
+
+Heap address: 0x0000000081c00000, size: 2020 MB, Compressed Oops mode: Non-zero based: 0x0000000081c00000
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (1 events):
+Event: 0.008 Loaded shared library C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\zip.dll
+
+
+Dynamic libraries:
+0x00007ff61c660000 - 0x00007ff61c66d000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe
+0x00007ff8d3cb0000 - 0x00007ff8d3ea5000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007ff8d1f70000 - 0x00007ff8d202e000 	C:\Windows\System32\KERNEL32.DLL
+0x00007ff8d1490000 - 0x00007ff8d1758000 	C:\Windows\System32\KERNELBASE.dll
+0x00007ff8d1a00000 - 0x00007ff8d1b00000 	C:\Windows\System32\ucrtbase.dll
+0x00007ff8b9ed0000 - 0x00007ff8b9ee5000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\VCRUNTIME140.dll
+0x00007ff8b9eb0000 - 0x00007ff8b9ec7000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\jli.dll
+0x00007ff8d3280000 - 0x00007ff8d3421000 	C:\Windows\System32\USER32.dll
+0x00007ff8d1460000 - 0x00007ff8d1482000 	C:\Windows\System32\win32u.dll
+0x00007ff8d3910000 - 0x00007ff8d393b000 	C:\Windows\System32\GDI32.dll
+0x00007ff8bd680000 - 0x00007ff8bd91a000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.1110_none_60b5254171f9507e\COMCTL32.dll
+0x00007ff8d1bb0000 - 0x00007ff8d1cbd000 	C:\Windows\System32\gdi32full.dll
+0x00007ff8d3430000 - 0x00007ff8d34ce000 	C:\Windows\System32\msvcrt.dll
+0x00007ff8d13c0000 - 0x00007ff8d145d000 	C:\Windows\System32\msvcp_win.dll
+0x00007ff8d3a70000 - 0x00007ff8d3aa0000 	C:\Windows\System32\IMM32.DLL
+0x000000005cc80000 - 0x000000005cc8c000 	C:\Program Files (x86)\360\Total Security\safemon\SafeWrapper.dll
+0x00007ff8d1e60000 - 0x00007ff8d1f0e000 	C:\Windows\System32\ADVAPI32.dll
+0x00007ff8d3bd0000 - 0x00007ff8d3c6c000 	C:\Windows\System32\sechost.dll
+0x00007ff8d3aa0000 - 0x00007ff8d3bc5000 	C:\Windows\System32\RPCRT4.dll
+0x00007ff886e10000 - 0x00007ff886ebc000 	C:\Program Files (x86)\360\Total Security\safemon\libzdtp64.dll
+0x00007ff8d2790000 - 0x00007ff8d2ed4000 	C:\Windows\System32\SHELL32.dll
+0x00007ff8d1f10000 - 0x00007ff8d1f65000 	C:\Windows\System32\SHLWAPI.dll
+0x00007ff8d0f40000 - 0x00007ff8d0f4a000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007ff8b9e10000 - 0x00007ff8b9eab000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\msvcp140.dll
+0x00007ff83f810000 - 0x00007ff840391000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\server\jvm.dll
+0x00007ff8d3270000 - 0x00007ff8d3278000 	C:\Windows\System32\PSAPI.DLL
+0x00007ff8cc5b0000 - 0x00007ff8cc5b9000 	C:\Windows\SYSTEM32\WSOCK32.dll
+0x00007ff8bf550000 - 0x00007ff8bf577000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007ff8d2ee0000 - 0x00007ff8d2f4b000 	C:\Windows\System32\WS2_32.dll
+0x00007ff8cfbd0000 - 0x00007ff8cfbe2000 	C:\Windows\SYSTEM32\kernel.appcore.dll
+0x00007ff8b9e00000 - 0x00007ff8b9e10000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\verify.dll
+0x00007ff8cf140000 - 0x00007ff8cf324000 	C:\Windows\SYSTEM32\DBGHELP.DLL
+0x00007ff8baac0000 - 0x00007ff8baaec000 	C:\Windows\SYSTEM32\dbgcore.DLL
+0x00007ff8d1970000 - 0x00007ff8d19f2000 	C:\Windows\System32\bcryptPrimitives.dll
+0x00007ff8b9dd0000 - 0x00007ff8b9df8000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.dll
+0x00007ff8b9dc0000 - 0x00007ff8b9dca000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\jimage.dll
+0x00007ff8b9da0000 - 0x00007ff8b9db8000 	C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\zip.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin;C:\Windows\SYSTEM32;C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.1110_none_60b5254171f9507e;C:\Program Files (x86)\360\Total Security\safemon;C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\server
+
+VM Arguments:
+jvm_args: -Dcom.android.sdkmanager.toolsdir=C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\6.0\bin\\.. 
+java_command: com.android.sdklib.tool.AvdManagerCli list target -c
+java_class_path (initial): C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\6.0\bin\..\lib\avdmanager-classpath.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 134217728                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2118123520                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5836300                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122910970                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122910970                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool UseCompressedClassPointers               = true                                 {lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                                 {lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK
+CLASSPATH=C:\Program Files\Unity\Hub\Editor\2021.3.45f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\6.0\bin\..\lib\avdmanager-classpath.jar
+PATH=C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\ARUNKUMAR\Downloads\gcc-14.1.0-no-debug\bin;C:\Users\ARUNKUMAR\Downloads\jdk-22_windows-x64_bin;C:\Program Files\Git\cmd;C:\Program Files\PuTTY\;C:\Users\ARUNKUMAR\Desktop\Soorya\flutter;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Users\ARUNKUMAR\AppData\Local\Programs\Python\Launcher\;C:\Users\ARUNKUMAR\AppData\Local\Microsoft\WindowsApps;C:\Users\ARUNKUMAR\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ARUNKUMAR\.dotnet\tools
+USERNAME=ARUNKUMAR
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 11, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10 , 64 bit Build 19041 (10.0.19041.1466)
+OS uptime: 0 days 1:24 hours
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 142 stepping 11 microcode 0xca, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx, fma
+
+Memory: 4k page, system-wide physical 8078M (695M free)
+TotalPageFile size 10864M (AvailPageFile size 5M)
+current process WorkingSet (physical memory assigned to process): 13M, peak: 13M
+current process commit charge ("private bytes"): 192M, peak: 192M
+
+vm_info: OpenJDK 64-Bit Server VM (11.0.14.1+1) for windows-amd64 JRE (11.0.14.1+1), built on Feb  9 2022 01:48:27 by "" with unknown MS VC++:1916
+
+END.

@@ -1,0 +1,41 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="BackButton">
+			<method name="OnBackButtonPressed"/>
+		</type>
+		<type fullname="Exit">
+			<method name="ExitToMainMenu"/>
+		</type>
+		<type fullname="FirebaseLoginRegister">
+			<method name="Login"/>
+			<method name="Register"/>
+		</type>
+		<type fullname="GameManager">
+			<method name="GoToMainMenu"/>
+			<method name="RestartGame"/>
+		</type>
+		<type fullname="LeaderboardButton">
+			<method name="OnButtonPressed"/>
+		</type>
+		<type fullname="MainMenu">
+			<method name="ExitGame"/>
+			<method name="OpenSettings"/>
+			<method name="PlayGame"/>
+		</type>
+		<type fullname="NameSceneManager">
+			<method name="ConfirmName"/>
+		</type>
+		<type fullname="PandaController">
+			<method name="OnLeftButtonDown"/>
+			<method name="OnLeftButtonUp"/>
+			<method name="OnRightButtonDown"/>
+			<method name="OnRightButtonUp"/>
+		</type>
+		<type fullname="PauseManager">
+			<method name="ExitToMainMenu"/>
+			<method name="RestartGame"/>
+			<method name="ResumeGame"/>
+			<method name="TogglePause"/>
+		</type>
+	</assembly>
+</linker>
